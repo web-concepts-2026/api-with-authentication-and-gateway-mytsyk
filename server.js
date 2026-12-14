@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import Fastify from 'fastify';
 import fastifyStatic from '@fastify/static';
 import { authRoutes } from './routes/auth.route.js';
-// import { productsRoutes } from './routes/products.route.js';
+import { productsRoutes } from './routes/products.route.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -20,7 +20,7 @@ export function buildApp() {
     });
 
     fastify.register(authRoutes);
-    // fastify.register(productsRoutes, { prefix: '/api' });
+    fastify.register(productsRoutes, { prefix: '/api' });
 
     return fastify;
 }
