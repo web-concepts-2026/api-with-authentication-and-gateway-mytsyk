@@ -1,3 +1,7 @@
+[hidden] {
+  display: none !important;
+}
+
 :root {
   --bg: #f4f6f4;
   --surface: #ffffff;
@@ -27,6 +31,60 @@ body {
 
 a { color: var(--primary); text-decoration: none; }
 a:hover { text-decoration: underline; }
+
+.header-actions {
+	display: flex;
+	align-items: center;
+	gap:12px;
+}
+
+.user-greeting {
+	font-size: .9rem;
+	color: #5eead4;
+	font-weight: 500;
+}
+
+.login-card {
+	max-width: 400px;
+	margin:40px auto;
+	padding:28px;
+	background: var(--surface);
+	border: 1px solid var(--border);
+	border-radius: var(--radius);
+}
+
+.login-card h1 {
+	margin: 0 0 6px;
+	font-size: 1.4rem;
+}
+
+.login-form {
+	display: flex;
+	flex-direction: column;
+	gap:14px;
+	margin-top: 20px;
+}
+
+.field {
+	display: flex;
+	flex-direction: column;
+	gap:6px;
+	font-size: 0.9rem;
+	font-weight: 500;
+}
+
+.field input {
+	padding: 9px 12px;
+	font: inherit;
+	border: 1px solid var(--border);
+	border-radius: 8px;
+	background: var(--bg);
+}
+
+.field input:focus {
+	outline: 2px solid var(--primary);
+	border-color: transparent;
+}
 
 .container {
   width: 100%;
