@@ -1,0 +1,24 @@
+{
+  "name": "final_ass",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "node --env-file=.env server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/web-concepts-2026/api-with-authentication-and-gateway-mytsyk.git"
+  },
+  "keywords": [],
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/web-concepts-2026/api-with-authentication-and-gateway-mytsyk/issues"
+  },
+  "homepage": "https://github.com/web-concepts-2026/api-with-authentication-and-gateway-mytsyk#readme",
+  "dependencies": {
+    "@fastify/static": "^11.0.0",
+    "fastify": "^5.12.9"
+  }
+}
