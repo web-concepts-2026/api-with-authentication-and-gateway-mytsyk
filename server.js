@@ -6,16 +6,16 @@ import fastifyStatic from '@fastify/static';
 import { authRoutes } from './routes/auth.route.js';
 import { productsRoutes } from './routes/products.route.js';
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
+const filename = fileURLToPath(import.meta.url);
+const dirname = path.dirname(filename);
 
 export function buildApp() {
     const fastify = Fastify({
-        logger: true,
+        logger: true ? process.env.NODE_ENV !== 'test' : false,
     });
 
     fastify.register(fastifyStatic, {
-        root: path.join(__dirname, 'public'),
+        root: path.join(dirname, 'public'),
         prefix: '/',
     });
 
@@ -25,7 +25,7 @@ export function buildApp() {
     return fastify;
 }
 
-if (process.argv[1] === __filename) {
+if (process.argv[1] === filename) {
     const fastify = buildApp();
     //3000 is a fallback if doesn't exist in .env
     const port = Number(process.env.PORT) || 3000;

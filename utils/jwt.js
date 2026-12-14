@@ -9,7 +9,6 @@ export function signToken(payload, secret, nowInSeconds = Math.floor(Date.now() 
 
     return jwt.sign(fullPayload, secret, {
         algorithm: 'HS256',
-        noTimestamp: true,
     });
 }
 
